@@ -5,3 +5,5 @@
 .practice-nav .section-head>button{white-space:nowrap;flex-shrink:0}
 
 .term-links{margin:18px 0}.term-links button{margin:0 7px 8px 0}.term-sources{font-size:12px;max-width:100%}.term-sources p{overflow-wrap:anywhere}.flashcard .term-sources{margin:0}.flashcard .term-sources button{text-align:left;white-space:normal}
+
+.exam-target{text-decoration-thickness:2px;text-underline-offset:5px}.target-hint{font-size:13px;color:var(--muted);margin:12px 0}.reading-layout>section{min-width:0}
