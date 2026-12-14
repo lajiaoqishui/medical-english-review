@@ -19,3 +19,5 @@
 .study-modes{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:16px 20px}.study-mode-buttons{display:flex;gap:8px;flex-shrink:0}.study-modes p{margin:0;flex:1;min-width:200px}.study-modes button{min-height:42px}@media(max-width:600px){.study-modes{gap:10px;padding:14px}.study-mode-buttons{width:100%}.study-mode-buttons button{flex:1}}
 
 .memorizing .option:disabled{opacity:1;cursor:default}.memorizing .option.correct{border-width:2px}
+
+.word-sources{font-size:12px;overflow-wrap:anywhere}.word-sources p{margin-top:8px}.flashcard .word-sources{margin:10px 0}
